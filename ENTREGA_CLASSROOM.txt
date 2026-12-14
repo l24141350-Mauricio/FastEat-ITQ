@@ -1,0 +1,30 @@
+INSTRUCCIONES DE ENTREGA - PROYECTO FINAL (SCD-1027)
+Asignatura: Tópicos Avanzados de Programación (SCD-1027)
+Institución: TecNM Campus Querétaro / Instituto Tecnológico de Querétaro (ITQ)
+Proyecto seleccionado: PRD 4 - FastEat: Pedidos Anticipados para Cafetería
+Correo / Usuario de prueba: l24141350@queretaro.tecnm.mx
+Fecha límite de entrega: Viernes 11 de Diciembre de 2026 (23:55 hrs)
+
+1. REPOSITORIO PÚBLICO EN GITHUB
+   - Sube todo el contenido de este paquete a un repositorio público en GitHub.
+   - URL a pegar en Classroom: https://github.com/<TU_USUARIO>/FastEat-ITQ
+
+2. ARCHIVO APK EN /apk
+   - Compila en Android Studio (Build -> Build Bundle(s) / APK(s) -> Build APK(s)) o ejecuta:
+     ./gradlew assembleDebug
+   - Copia app/build/outputs/apk/debug/app-debug.apk hacia apk/app-debug.apk
+   - Asegúrate de que apk/app-debug.apk esté incluido en el repositorio de GitHub.
+
+3. HISTORIAL INCREMENTAL DE COMMITS
+   - Realiza commits escalonados que reflejen el avance del proyecto (puedes usar
+     el script init_git_commits.sh como base y agregar tus propios commits al
+     agregar capturas y compilar el APK).
+
+4. REVISAR EN README.md
+   - Sección 1: Título y Datos del Proyecto
+   - Sección 2: Visión General y Roles
+   - Sección 3: Matriz de Requisitos Técnicos
+   - Sección 4: Demostración Visual (agrega tus capturas de pantalla de la app)
+   - Sección 5: Instrucciones de Compilación y Ejecución (incluye google-services.json)
+   - Sección 6: Ejecución de Pruebas (./gradlew test y ./gradlew connectedDebugAndroidTest)
+   - Sección 7: Cuentas de Prueba (Demo Accounts)
